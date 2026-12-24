@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "cftwin: a physics-informed digital twin for corrosion-fatigue crack growth prognosis"
+abstract: >-
+  Paris-Walker linear-elastic fracture mechanics with a pluggable environment
+  acceleration term, particle-filter updating of crack-growth parameters from
+  inspection sizing data, and conversion of the posterior into exceedance
+  probability, remaining useful life and a risk-informed inspection interval.
+  All bundled data are synthetic and all bundled material and environment
+  parameters are illustrative placeholders.
+authors:
+  - family-names: Haque
+    given-names: Efat Ara
+version: 0.1.0
+date-released: "2026-12-23"
+license: MIT
+keywords:
+  - corrosion fatigue
+  - fracture mechanics
+  - crack growth
+  - digital twin
+  - particle filter
+  - prognostics
+references:
+  - type: article
+    title: >-
+      Digital Twin-Based Corrosion-Fatigue Crack Growth Prediction in 316L
+      Stainless Steel and Alloy 690 for Nuclear Primary-Circuit Integrity
+      Assessment
+    authors:
+      - family-names: Haque
+        given-names: Efat Ara
+    journal: American Journal of Scholarly Research and Innovation
+    volume: 16
+    issue: 5
+    start: 1
+    end: 26
+    year: 2026
+    doi: 10.63125/6jpjqp76
+    notes: Related work by the author on the same topic.
